@@ -15,9 +15,9 @@ app.use(cors()); //middleware to enable CORS
 const PORT = 7000;
 
 
-//test api
+//test api 
 app.get('/test', (req, res) => {
-  res.send('Hello World!');
+  res.send('Hello from the backend!');
 });
 app.use('/auth', authRoutes);
 app.listen(PORT, () => {
