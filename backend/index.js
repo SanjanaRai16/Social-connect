@@ -5,6 +5,7 @@ import express from 'express';
 import mongoConnection from './db.js';
 import dotenv from 'dotenv';
 import cors from 'cors'
+import authRoutes from './routes/authRoutes.js';
 dotenv.config(); // Load environment variables from .env file
 const app = express();
 app.use(express.json()); 
@@ -18,7 +19,7 @@ const PORT = 7000;
 app.get('/test', (req, res) => {
   res.send('Hello World!');
 });
-
+app.use('/auth', authRoutes);
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });

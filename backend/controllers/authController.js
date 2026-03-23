@@ -1,6 +1,6 @@
-import User from "../models/User";
+import User from "../models/User.js";
 import bcrypt from "bcryptjs";
-import sendEmail from "../services/emailSet";
+import sendEmail from "../services/emailSet.js";
 export const registerUser = async (req, res) => {
     try {
         const { name, phone, email, password } = req.body;
